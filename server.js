@@ -5,6 +5,7 @@ const userRoutes = require('./src/routes/userRoutes'); //Importa as rotas de usu
 const teamRoutes = require('./src/routes/teamRoutes');
 const playerRoutes = require('./src/routes/playerRoutes');
 const gameRoutes = require('./src/routes/gameRoutes');
+const PORT = 3000;
 
 
 const app = express(); //Define a variável app como uma instância do Express, que será usada para configurar o servidor e as rotas
@@ -21,7 +22,7 @@ app.use(playerRoutes);
 app.use(gameRoutes);
 
 // Iniciar o servidor
-const PORT = 3000; //Por que essa variável foi definida? Não é mais comum usar o listen(,3000)?
 app.listen(PORT, () => {
     console.log(`Servidor rodando na porta ${PORT}`);
 });
+module.exports = app;
